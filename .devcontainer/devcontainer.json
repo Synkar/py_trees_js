@@ -1,0 +1,49 @@
+{
+    "name": "py_trees_js",
+
+    "build": {
+        "dockerfile": "./Dockerfile",
+        "args": {
+            "NAME": "py_trees_js",
+            "PYTHON_VERSION": "3.10",
+            "DEBIAN_VERSION": "bullseye"
+        },
+        "context": ".."
+    },
+    "containerEnv": {
+        "DISPLAY": "${localEnv:DISPLAY}",
+        "QT_DEBUG_PLUGINS": "1"
+    },
+    "remoteUser": "zen",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "bierner.github-markdown-preview",
+                "bierner.markdown-preview-github-styles",
+                "bungcip.better-toml",
+                "streetsidesoftware.code-spell-checker",
+                "ms-python.python",
+                "charliermarsh.ruff",
+                "tht13.rst-vscode"
+            ]
+        }
+    },
+    "postCreateCommand": "uv sync",
+    "mounts": [
+        {
+            "source": "/tmp/.X11-unix",
+            "target": "/tmp/.X11-unix:ro",
+            "type": "bind"
+        }
+    ],
+    "runArgs": [
+        "--runtime=nvidia",
+        "--gpus",
+        "all",
+        "--network",
+        "host"
+    ]
+    // Breaks codespaces
+    // "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces,type=bind",
+    // "workspaceFolder": "/workspaces"
+ }
