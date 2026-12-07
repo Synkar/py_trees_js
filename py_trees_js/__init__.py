@@ -6,13 +6,13 @@
 # Documentation
 ##############################################################################
 
-"""
-PyTrees javascript libraries and development/demo qt-js hybrid viewer.
-"""
+"""PyTrees javascript libraries and development/demo qt-js hybrid viewer."""
+
 ##############################################################################
 # Imports
 ##############################################################################
 
+# isort: off
 from . import resources
-
 from . import viewer
+# isort: on

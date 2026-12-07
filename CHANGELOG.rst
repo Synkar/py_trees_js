@@ -2,9 +2,42 @@
 Changelog
 =========
 
-Forthcoming
------------
-* ...
+0.7.0 (2026-09-14)
+------------------
+* [js] Performance improvements (`#161 <https://github.com/splintered-reality/py_trees_js/issues/161>`_)
+* [infra] Switch to uv and add automatic PyPi publish on release (`#160 <https://github.com/splintered-reality/py_trees_js/issues/160>`_)
+* [infra] Use older license syntax to make ROS happy
+* [infra] Fix build warnings (`#159 <https://github.com/splintered-reality/py_trees_js/issues/159>`_)
+* Contributors: Sebastian Castro
+
+0.6.7 (2026-07-13)
+------------------
+* [infra] Fix package.xml dependencies for newer Ubuntu distros (`#157 <https://github.com/splintered-reality/py_trees_js/issues/157>`_)
+* Add resource file (`#156 <https://github.com/splintered-reality/py_trees_js/issues/156>`_)
+* Add myself to maintainers list (`#154 <https://github.com/splintered-reality/py_trees_js/issues/154>`_)
+* Contributors: Sebastian Castro
+
+0.6.6 (2025-01-13)
+------------------
+* [infra] Add dummy test to make buildfarm happy
+* [infra] Fix repo URL in package.xml
+* Contributors: Sebastian Castro
+
+0.6.5 (2025-01-11)
+------------------
+* [formatter] reformat auto-generated resources.py
+* [linter] 2 lines between methods
+* [readme] fix preview instructions, elucidate non-nvidia alternatives
+* [vscode] devcontainer DISPLAY fix
+* Contributors: Daniel Stonier
+
+0.6.4 (2022-02-24)
+------------------
+* [actions] pre-merge and update-cache, `#146 <https://github.com/splintered-reality/py_trees_js/pull/146>`_ 
+* [actions] push containers, `#144 <https://github.com/splintered-reality/py_trees_js/pull/144>`_ 
+* [poetry] update project to use poetry, `#143 <https://github.com/splintered-reality/py_trees_js/pull/143>`_ 
+* [vscode] devcontainer workflows, `#143 <https://github.com/splintered-reality/py_trees_js/pull/143>`_ 
+* [tests] basic tests, formatting, linting, `#143 <https://github.com/splintered-reality/py_trees_js/pull/143>`_ 
 
 0.6.3 (2020-05-05)
 ------------------

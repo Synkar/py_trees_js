@@ -1,4 +1,8 @@
+build
+dist
 __pycache__
 *doc/html
 *egg-info
 *.md.html
+.venv
+.coverage
